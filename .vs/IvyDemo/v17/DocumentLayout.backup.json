@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Demo\\IvyDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|d:\\demo\\ivydemo\\extensions\\newidextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|solutionrelative:extensions\\newidextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|d:\\demo\\ivydemo\\apps\\helloapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|solutionrelative:apps\\helloapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|d:\\demo\\ivydemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|d:\\demo\\ivydemo\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|d:\\demo\\ivydemo\\entities\\entityrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039638F3-A6D7-FB67-E733-27BD896EFDC4}|IvyDemo.csproj|solutionrelative:entities\\entityrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewIdExtensions.cs",
+              "DocumentMoniker": "D:\\Demo\\IvyDemo\\Extensions\\NewIdExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\NewIdExtensions.cs",
+              "ToolTip": "D:\\Demo\\IvyDemo\\Extensions\\NewIdExtensions.cs",
+              "RelativeToolTip": "Extensions\\NewIdExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:53:03.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EntityRecord.cs",
+              "DocumentMoniker": "D:\\Demo\\IvyDemo\\Entities\\EntityRecord.cs",
+              "RelativeDocumentMoniker": "Entities\\EntityRecord.cs",
+              "ToolTip": "D:\\Demo\\IvyDemo\\Entities\\EntityRecord.cs",
+              "RelativeToolTip": "Entities\\EntityRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:42:51.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Demo\\IvyDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Demo\\IvyDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:30:10.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Demo\\IvyDemo\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Demo\\IvyDemo\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-26T08:30:01.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HelloApp.cs",
+              "DocumentMoniker": "D:\\Demo\\IvyDemo\\Apps\\HelloApp.cs",
+              "RelativeDocumentMoniker": "Apps\\HelloApp.cs",
+              "ToolTip": "D:\\Demo\\IvyDemo\\Apps\\HelloApp.cs",
+              "RelativeToolTip": "Apps\\HelloApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:29:40.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
